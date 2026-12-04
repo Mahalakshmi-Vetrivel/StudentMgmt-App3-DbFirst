@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],           // JSX + fast refresh
   server: {
     port: 5173,
-    strictPort: true,           // fail instead of silently using another port (Selenium expects 5173)
+    strictPort: true,           // fail instead of silently using another port (the API allows CORS only from 5173)
     // PROXY: the browser calls http://localhost:5173/api/..., and Vite forwards it to the API.
     // So the React code can always use the relative URL "/api".
     proxy: {
